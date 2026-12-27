@@ -1,4 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Copyright (C) 2026 Mauromago
+  This Inkscape extension is free software under the GNU GPL v3 or later.
+  Developed with the assistance of AI.
+-->
 <inkscape-extension xmlns="http://www.inkscape.org/namespace/inkscape/extension">
     <name>Taglia con tracciato (Beta)</name>
     <id>org.inkscape.cut_by_path.beta</id>
