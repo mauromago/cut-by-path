@@ -5,7 +5,7 @@
   Developed with the assistance of AI.
 -->
 <inkscape-extension xmlns="http://www.inkscape.org/namespace/inkscape/extension">
-    <name>Taglia con tracciato (Beta)</name>
+    <name>Taglia con tracciato</name>
     <id>org.inkscape.cut_by_path.beta</id>
     <param name="tol" type="float" min="0.0001" max="1.0" precision="4" gui-text="Tolleranza intersezione:">0.0010</param>
     <effect needs-live-preview="false">
